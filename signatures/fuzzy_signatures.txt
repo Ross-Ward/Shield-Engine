@@ -1,0 +1,3 @@
+# Shield Fuzzy Signatures
+# Format: FUZZY_HASH|THREAT_NAME
+# Example: ARXBM|Mock.Variant.A
