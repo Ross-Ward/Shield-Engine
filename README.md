@@ -1,3 +1,5 @@
+![Shield](./public/banner.svg)
+
 <p align="center">
   <img src="media/shield_labs_logo.png" width="400" alt="Shield Labs Logo">
 </p>
